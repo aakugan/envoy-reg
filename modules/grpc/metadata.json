@@ -11,7 +11,8 @@
         "github:grpc/grpc"
     ],
     "versions": [
-        "1.83.0.envoy"
+        "1.83.0.envoy",
+        "1.84.0.envoy"
     ],
     "yanked_versions": {}
 }
