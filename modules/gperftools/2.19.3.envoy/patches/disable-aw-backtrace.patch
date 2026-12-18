@@ -1,0 +1,15 @@
+--- a/BUILD.bazel	2026-12-18 16:45:06.191242111 +0000
++++ b/BUILD.bazel	2026-12-18 16:45:06.199242247 +0000
+@@ -44,9 +44,11 @@
+ # stack trace capturing on Linux/x86-64 and Linux/aarch64. It needs
+ # glibc 2.35 or later (for _dl_find_object). Pass
+ # --@gperftools//:enable_aw_backtrace=false to build without it.
++# Envoy: off by default, its toolchain sysroot has an older glibc. Pass
++# --@gperftools//:enable_aw_backtrace=true to build with it.
+ bool_flag(
+     name = "enable_aw_backtrace",
+-    build_setting_default = True,
++    build_setting_default = False,
+ )
+ 
+ config_setting(

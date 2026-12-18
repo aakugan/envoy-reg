@@ -1,0 +1,17 @@
+{
+    "homepage": "https://github.com/gperftools/gperftools",
+    "maintainers": [
+        {
+            "email": "maintainers@envoyproxy.io",
+            "github": "envoyproxy",
+            "name": "Envoy Proxy Maintainers"
+        }
+    ],
+    "repository": [
+        "github:gperftools/gperftools"
+    ],
+    "versions": [
+        "2.19.3.envoy"
+    ],
+    "yanked_versions": {}
+}
