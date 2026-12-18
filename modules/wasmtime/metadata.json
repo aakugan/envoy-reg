@@ -13,7 +13,8 @@
     "versions": [
         "45.0.2.envoy",
         "45.0.2.envoy.1",
-        "49.0.5.envoy"
+        "49.0.5.envoy",
+        "51.0.2.envoy"
     ],
     "yanked_versions": {}
 }
