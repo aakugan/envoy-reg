@@ -1,0 +1,5 @@
+{
+    "url": "https://github.com/envoyproxy/examples/archive/refs/tags/v0.2.19.tar.gz",
+    "integrity": "sha256-iyS6ugOffeQdGzaTVbV1DYIjv1DWKzHMQ/NqB3MkN4w=",
+    "strip_prefix": "examples-0.2.19"
+}
